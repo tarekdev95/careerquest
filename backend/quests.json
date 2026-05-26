@@ -1,0 +1,426 @@
+{
+  "questionnaire": {
+    "title": "Quiz Multi-Niveaux",
+
+    "steps": [
+
+      {
+        "step_id": 1,
+        "step_title": "Mathématiques",
+
+        "questions": [
+
+          {
+            "question_id": 1,
+            "question": "Combien font 7 * 8 ?",
+            "suggestion": {
+              "option_a": "54",
+              "option_b": "56",
+              "option_c": "58",
+              "option_d": "60"
+            },
+            "answer": "56",
+            "solution": "7 multiplié par 8 donne 56."
+          },
+
+          {
+            "question_id": 2,
+            "question": "Quel est le résultat de 144 / 12 ?",
+            "suggestion": {
+              "option_a": "10",
+              "option_b": "11",
+              "option_c": "12",
+              "option_d": "13"
+            },
+            "answer": "12",
+            "solution": "144 divisé par 12 donne 12."
+          },
+
+          {
+            "question_id": 3,
+            "question": "Combien y a-t-il de côtés dans un hexagone ?",
+            "suggestion": {
+              "option_a": "5",
+              "option_b": "6",
+              "option_c": "7",
+              "option_d": "8"
+            },
+            "answer": "6",
+            "solution": "Un hexagone a 6 côtés."
+          },
+
+          {
+            "question_id": 4,
+            "question": "Quel est le carré de 9 ?",
+            "suggestion": {
+              "option_a": "81",
+              "option_b": "80",
+              "option_c": "82",
+              "option_d": "79"
+            },
+            "answer": "81",
+            "solution": "Le carré de 9 est 81."
+          },
+
+          {
+            "question_id": 5,
+            "question": "Combien font 15 + 27 ?",
+            "suggestion": {
+              "option_a": "40",
+              "option_b": "41",
+              "option_c": "42",
+              "option_d": "43"
+            },
+            "answer": "42",
+            "solution": "15 plus 27 donne 42."
+          },
+
+          {
+            "question_id": 6,
+            "question": "Quel nombre vient après 999 ?",
+            "suggestion": {
+              "option_a": "1000",
+              "option_b": "1001",
+              "option_c": "1002",
+              "option_d": "1003"
+            },
+            "answer": "1000",
+            "solution": "Le nombre qui vient après 999 est 1000."
+          },
+
+          {
+            "question_id": 7,
+            "question": "Combien font 3³ ?",
+            "suggestion": {
+              "option_a": "27",
+              "option_b": "28",
+              "option_c": "29",
+              "option_d": "30"
+            },
+            "answer": "27",
+            "solution": "3 élevé à la puissance 3 donne 27."
+          },
+
+          {
+            "question_id": 8,
+            "question": "Quel est le périmètre d'un carré de côté 5 cm ?",
+            "suggestion": {
+              "option_a": "15 cm",
+              "option_b": "20 cm",
+              "option_c": "25 cm",
+              "option_d": "30 cm"
+            },
+            "answer": "20 cm",
+            "solution": "Le périmètre d'un carré est 4 fois la longueur d'un côté. Donc, 4 * 5 = 20 cm."
+          },
+
+          {
+            "question_id": 9,
+            "question": "Combien font 50 % de 200 ?",
+            "suggestion": {
+              "option_a": "100",
+              "option_b": "150",
+              "option_c": "200",
+              "option_d": "250"
+            },
+            "answer": "100",
+            "solution": "50 % de 200 est 100."
+          },
+
+          {
+            "question_id": 10,
+            "question": "Quel est le plus petit nombre premier ?",
+            "suggestion": {
+              "option_a": "1",
+              "option_b": "2",
+              "option_c": "3",
+              "option_d": "4"
+            },
+            "answer": "2",
+            "solution": "Le plus petit nombre premier est 2."
+          }
+
+        ]
+      },
+
+      {
+        "step_id": 2,
+        "step_title": "Culture Générale",
+
+        "questions": [
+
+          {
+            "question_id": 11,
+            "question": "Quelle est la capitale de la France ?",
+            "suggestion": {
+              "option_a": "Lyon",
+              "option_b": "Marseille",
+              "option_c": "Paris",
+              "option_d": "Toulouse"
+            },
+            "answer": "Paris",
+            "solution": "La capitale de la France est Paris."
+          },
+
+          {
+            "question_id": 12,
+            "question": "Quel océan sépare l’Europe de l’Amérique ?",
+            "suggestion": {
+              "option_a": "L’océan Pacifique",
+              "option_b": "L’océan Atlantique",
+              "option_c": "L’océan Indien",
+              "option_d": "L’océan Arctique"
+            },
+            "answer": "L’océan Atlantique",
+            "solution": "L’océan Atlantique sépare l’Europe de l’Amérique."
+          },
+
+          {
+            "question_id": 13,
+            "question": "Qui a peint la Joconde ?",
+            "suggestion": {
+              "option_a": "Pablo Picasso",
+              "option_b": "Vincent van Gogh",
+              "option_c": "Léonard de Vinci",
+              "option_d": "Michel-Ange"
+            },
+            "answer": "Léonard de Vinci",
+            "solution": "La Joconde a été peinte par Léonard de Vinci."
+          },
+
+          {
+            "question_id": 14,
+            "question": "Combien y a-t-il de continents sur Terre ?",
+            "suggestion": {
+              "option_a": "5",
+              "option_b": "6",
+              "option_c": "7",
+              "option_d": "8"
+            },
+            "answer": "7",
+            "solution": "Il y a 7 continents sur Terre."
+          },
+
+          {
+            "question_id": 15,
+            "question": "Quel est le plus grand désert du monde ?",
+            "suggestion": {
+              "option_a": "Le désert du Sahara",
+              "option_b": "Le désert de Gobi",
+              "option_c": "Le désert antarctique",
+              "option_d": "Le désert de Kalahari"
+            },
+            "answer": "Le désert antarctique",
+            "solution": "Le plus grand désert du monde est le désert antarctique."
+          },
+
+          {
+            "question_id": 16,
+            "question": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+            "suggestion": {
+              "option_a": "Libye",
+              "option_b": "Syrie",
+              "option_c": "Égypte",
+              "option_d": "Jordanie"
+            },
+            "answer": "Égypte",
+            "solution": "Les pyramides de Gizeh se trouvent en Égypte."
+          },
+
+          {
+            "question_id": 17,
+            "question": "Quel est le symbole chimique de l’eau ?",
+            "suggestion": {
+              "option_a": "H2O",
+              "option_b": "CO2",
+              "option_c": "NaCl",
+              "option_d": "O2"
+            },
+            "answer": "H2O",
+            "solution": "Le symbole chimique de l’eau est H2O."
+          },
+
+          {
+            "question_id": 18,
+            "question": "Qui a écrit « Les Misérables » ?",
+            "suggestion": {
+              "option_a": "Émile Zola",
+              "option_b": "Honoré de Balzac",
+              "option_c": "Victor Hugo",
+              "option_d": "Guy de Maupassant"
+            },
+            "answer": "Victor Hugo",
+            "solution": "« Les Misérables » a été écrit par Victor Hugo."
+          },
+
+          {
+            "question_id": 19,
+            "question": "Quel est l’animal terrestre le plus rapide ?",
+            "suggestion": {
+              "option_a": "Le léopard",
+              "option_b": "Le cheval",
+              "option_c": "Le guépard",
+              "option_d": "Le lièvre"
+            },
+            "answer": "Le guépard",
+            "solution": "L’animal terrestre le plus rapide est le guépard."
+          },
+
+          {
+            "question_id": 20,
+            "question": "Quelle planète est surnommée la planète rouge ?",
+            "suggestion": {
+              "option_a": "Vénus",
+              "option_b": "Mercure",
+              "option_c": "Mars",
+              "option_d": "Jupiter"
+            },
+            "answer": "Mars",
+            "solution": "La planète rouge est Mars."
+          }
+
+        ]
+      },
+
+      {
+        "step_id": 3,
+        "step_title": "Musique",
+
+        "questions": [
+
+          {
+            "question_id": 21,
+            "question": "Combien y a-t-il de notes dans une gamme classique ?",
+            "suggestion": {
+              "option_a": "5",
+              "option_b": "6",
+              "option_c": "7",
+              "option_d": "8"
+            },
+            "answer": "7",
+            "solution": "Il y a 7 notes dans une gamme classique."
+          },
+
+          {
+            "question_id": 22,
+            "question": "Quel instrument possède 88 touches ?",
+            "suggestion": {
+              "option_a": "Le violon",
+              "option_b": "Le piano",
+              "option_c": "La guitare",
+              "option_d": "La trompette"
+            },
+            "answer": "Le piano",
+            "solution": "Le piano possède 88 touches."
+          },
+
+          {
+            "question_id": 23,
+            "question": "Quel groupe a chanté « Bohemian Rhapsody » ?",
+            "suggestion": {
+              "option_a": "The Beatles",
+              "option_b": "Led Zeppelin",
+              "option_c": "Queen",
+              "option_d": "Pink Floyd"
+            },
+            "answer": "Queen",
+            "solution": "« Bohemian Rhapsody » a été chanté par le groupe Queen."
+          },
+
+          {
+            "question_id": 24,
+            "question": "Qui est surnommé le Roi de la Pop ?",
+            "suggestion": {
+              "option_a": "The Beatles",
+              "option_b": "Michael Jackson",
+              "option_c": "Madonna",
+              "option_d": "Prince"
+            },
+            "answer": "Michael Jackson",
+            "solution": "Michael Jackson est surnommé le Roi de la Pop."
+          },
+
+          {
+            "question_id": 25,
+            "question": "Quel instrument utilise des baguettes ?",
+            "suggestion": {
+              "option_a": "Le violon",
+              "option_b": "Le piano",
+              "option_c": "La guitare",
+              "option_d": "La batterie"
+            },
+            "answer": "La batterie",
+            "solution": "La batterie utilise des baguettes."
+          },
+
+          {
+            "question_id": 26,
+            "question": "Quel chanteur est connu pour la chanson « Shape of You » ?",
+            "suggestion": {
+              "option_a": "Ed Sheeran",
+              "option_b": "Justin Bieber",
+              "option_c": "Dua Lipa",
+              "option_d": "Ariana Grande"
+            },
+            "answer": "Ed Sheeran",
+            "solution": "Ed Sheeran est connu pour la chanson « Shape of You »."
+          },
+
+          {
+            "question_id": 27,
+            "question": "Quel instrument est souvent associé au jazz ?",
+            "suggestion": {
+              "option_a": "Le piano",
+              "option_b": "Le saxophone",
+              "option_c": "La trompette",
+              "option_d": "Le guitare"
+            },
+            "answer": "Le saxophone",
+            "solution": "Le saxophone est souvent associé au jazz."
+          },
+
+          {
+            "question_id": 28,
+            "question": "Quel artiste français a chanté « Je te promets » ?",
+            "suggestion": {
+              "option_a": "Sébastien Tellier",
+              "option_b": "Johnny Hallyday",
+              "option_c": "Zazie",
+              "option_d": "Christophe"
+            },
+            "answer": "Johnny Hallyday",
+            "solution": "Johnny Hallyday a chanté « Je te promets »."
+          },
+
+          {
+            "question_id": 29,
+            "question": "Quel symbole musical indique le silence ?",
+            "suggestion": {
+              "option_a": "Une croche",
+              "option_b": "Une double croche",
+              "option_c": "Une pause",
+              "option_d": "Un point"
+            },
+            "answer": "Une pause",
+            "solution": "Le symbole musical qui indique le silence est une pause."
+          },
+
+          {
+            "question_id": 30,
+            "question": "Quel groupe célèbre était composé de John Lennon et Paul McCartney ?",
+            "suggestion": {
+              "option_a": "The Beatles",
+              "option_b": "Led Zeppelin",
+              "option_c": "Queen",
+              "option_d": "Pink Floyd"
+            },
+            "answer": "The Beatles",
+            "solution": "Le groupe célèbre composé de John Lennon et Paul McCartney est The Beatles."
+          }
+
+        ]
+      }
+
+    ]
+  }
+}

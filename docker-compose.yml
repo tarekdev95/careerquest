@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./backend:/app
+      - sqlite_data:/app/instance  # Adaptez le chemin selon où Flask crée votre base .db
+    environment:
+      - FLASK_ENV=development
+      - PORT=9000
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+
+volumes:
+  sqlite_data:

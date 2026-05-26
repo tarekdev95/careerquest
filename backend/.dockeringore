@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+.git
+.gitignore
+README.md
+
+# Évite d'écraser la base de données locale du conteneur lors du build
+*.db
+*.sqlite3
+instance/
