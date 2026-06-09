@@ -1,0 +1,34 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: careerquest2-ingress
+  namespace: careerquest2
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+    # Décommentez si vous utilisez cert-manager pour HTTPS :
+    # cert-manager.io/cluster-issuer: "letsencrypt-prod"
+spec:
+  ingressClassName: nginx
+  # tls:
+  #   - hosts:
+  #       - careerquest2.votre-domaine.com
+  #     secretName: careerquest2-tls
+  rules:
+    - host: careerquest2.votre-domaine.com
+      # Remplacez par votre domaine réel
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: backend-service
+                port:
+                  number: 9000
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend-service
+                port:
+                  number: 80
